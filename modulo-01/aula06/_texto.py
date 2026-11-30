@@ -22,4 +22,4 @@ print(frases[9::2]) # vai me retornar os caracteres do índice 9 ao índice 20, 
 #replace() é um método que substitui um determinado caractere por outro em uma sequência de caracteres. Por exemplo, frases.replace("Python", "Java") retornará "Curso em Vídeo Java", que é a frase original com a palavra "Python" substituída por "Java".
 #frase.find("Curso") vai me retornar 0, que é a posição da palavra "Curso" na frase "Curso em Vídeo Python". Se eu escrever frase.find("Java"), ele vai me retornar -1, que significa que a palavra "Java" não foi encontrada na frase.
 
-#
+#revisitar a aula 09 no curso em video 
